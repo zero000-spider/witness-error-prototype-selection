@@ -1,0 +1,200 @@
+{
+  "reproduced_prior_json": true,
+  "reproduced_seed_only_comparisons": 48,
+  "har_leave_one_subject_cases": 225,
+  "joint_size_comparisons_crossing_zero": [
+    [
+      "har",
+      "witness_count"
+    ],
+    [
+      "htru2",
+      "witness_count"
+    ],
+    [
+      "htru2",
+      "cluster_size"
+    ]
+  ],
+  "draws": 10000,
+  "exploratory_leave_one_dataset_out_pp": {
+    "cluster_size": {
+      "avila": 0.5107757338771968,
+      "drybean": 0.46254348759339053,
+      "letter": 0.49309315793772773,
+      "optdigits": 0.5197629402477729,
+      "satimage": 0.37407022839351933,
+      "segment": 0.5323930226900264,
+      "spambase": 0.3929693004668881
+    },
+    "error_rate": {
+      "avila": 0.0505247372544404,
+      "drybean": 0.07342097091603346,
+      "letter": 0.020379676851544442,
+      "optdigits": 0.040700351154054536,
+      "satimage": -0.006644415654313285,
+      "segment": 0.024777196177475647,
+      "spambase": 0.07575803271368901
+    },
+    "witness_count": {
+      "avila": 0.34962948395911925,
+      "drybean": 0.27643607269440634,
+      "letter": 0.3021886041836641,
+      "optdigits": 0.3026082978889655,
+      "satimage": 0.1950956990665139,
+      "segment": 0.3157141142704208,
+      "spambase": 0.3317964263619129
+    },
+    "random": {
+      "avila": 0.3646168653811847,
+      "drybean": 0.3716726441420966,
+      "letter": 0.4023679053176947,
+      "optdigits": 0.42792809595739206,
+      "satimage": 0.32096835996332507,
+      "segment": 0.3845060219303516,
+      "spambase": 0.3679645992582788
+    }
+  },
+  "har": {
+    "outer_test_rows": 2947,
+    "outer_test_groups": 9,
+    "effects": {
+      "witness_count": {
+        "mean_pp": 0.8113112422772417,
+        "test_groups_percentile_95_pp": [
+          0.14377731726258447,
+          1.4470929365291507
+        ],
+        "test_groups_and_seeds_percentile_95_pp": [
+          -0.05377917810592478,
+          1.6936949491617557
+        ],
+        "leave_one_subject_out_range_pp": [
+          0.6236109119413324,
+          1.0296760482369272
+        ]
+      },
+      "cluster_size": {
+        "mean_pp": 0.9791367497836511,
+        "test_groups_percentile_95_pp": [
+          0.3851122121958394,
+          1.4874326355346579
+        ],
+        "test_groups_and_seeds_percentile_95_pp": [
+          0.07766249691135896,
+          2.0804039599564055
+        ],
+        "leave_one_subject_out_range_pp": [
+          0.8286427184851375,
+          1.2185715198656766
+        ]
+      },
+      "random": {
+        "mean_pp": 0.9221253359903292,
+        "test_groups_percentile_95_pp": [
+          0.1057931769986318,
+          1.6458804779823437
+        ],
+        "test_groups_and_seeds_percentile_95_pp": [
+          -0.49637159664308395,
+          2.2697020252323834
+        ],
+        "leave_one_subject_out_range_pp": [
+          0.7338693459294121,
+          1.2138729687508643
+        ]
+      },
+      "error_rate": {
+        "mean_pp": -0.012470607501975373,
+        "test_groups_percentile_95_pp": [
+          -0.5673280551453685,
+          0.4734423039105782
+        ],
+        "test_groups_and_seeds_percentile_95_pp": [
+          -0.8915835964540415,
+          0.7543297299337092
+        ],
+        "leave_one_subject_out_range_pp": [
+          -0.1152663167131962,
+          0.20338603930305732
+        ]
+      },
+      "psc_10": {
+        "mean_pp": 4.208237205327947,
+        "test_groups_percentile_95_pp": [
+          2.2868765056448717,
+          5.847863653749865
+        ],
+        "test_groups_and_seeds_percentile_95_pp": [
+          1.9056302841912955,
+          6.290211965016215
+        ],
+        "leave_one_subject_out_range_pp": [
+          3.7930277352300346,
+          5.018481306016329
+        ]
+      }
+    }
+  },
+  "htru2": {
+    "outer_test_rows": 5370,
+    "outer_test_groups": 5370,
+    "effects": {
+      "witness_count": {
+        "mean_pp": 0.5685206309089574,
+        "test_groups_percentile_95_pp": [
+          0.137125962395636,
+          0.9875011409461314
+        ],
+        "test_groups_and_seeds_percentile_95_pp": [
+          -0.09725218099449424,
+          1.2360392512651897
+        ]
+      },
+      "cluster_size": {
+        "mean_pp": 0.5663408743880538,
+        "test_groups_percentile_95_pp": [
+          0.13216653880989326,
+          0.9818422694368198
+        ],
+        "test_groups_and_seeds_percentile_95_pp": [
+          -0.06713082896882253,
+          1.2101981449140278
+        ]
+      },
+      "random": {
+        "mean_pp": 0.5746742775307889,
+        "test_groups_percentile_95_pp": [
+          0.15206023314799927,
+          0.9874875631701449
+        ],
+        "test_groups_and_seeds_percentile_95_pp": [
+          -0.11865961785451817,
+          1.2568515854439082
+        ]
+      },
+      "error_rate": {
+        "mean_pp": 0.040225112042011624,
+        "test_groups_percentile_95_pp": [
+          -0.09568788583856414,
+          0.1802999189602485
+        ],
+        "test_groups_and_seeds_percentile_95_pp": [
+          -0.2275162807766225,
+          0.3122609322491864
+        ]
+      },
+      "psc_10": {
+        "mean_pp": 7.661635429453478,
+        "test_groups_percentile_95_pp": [
+          6.5014432114567295,
+          8.84648548163246
+        ],
+        "test_groups_and_seeds_percentile_95_pp": [
+          6.213344532821517,
+          9.120118264338334
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "archive": {
+    "har": {
+      "source_url": "https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip",
+      "file": "har.zip",
+      "bytes": 61005872,
+      "sha256": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031",
+      "train_shape": [
+        7352,
+        561
+      ],
+      "test_shape": [
+        2947,
+        561
+      ],
+      "train_groups": 21,
+      "test_groups": 9
+    },
+    "htru2": {
+      "source_url": "https://archive.ics.uci.edu/static/public/372/htru2.zip",
+      "file": "htru2.zip",
+      "bytes": 1563015,
+      "sha256": "ba442c076dd22a8952700f26e38499fc1806037dcf7bea0e125e6bfba393f379",
+      "train_shape": [
+        12528,
+        8
+      ],
+      "test_shape": [
+        5370,
+        8
+      ],
+      "train_groups": 12528,
+      "test_groups": 5370
+    }
+  },
+  "splits": {
+    "har_372": {
+      "file_hash": "6e453495bf48e04b925c54c66781ce0271a67d6ea264501386bbcc61cd325120",
+      "pool_rows": 5281,
+      "witness_rows": 2071,
+      "pool_groups": 15,
+      "witness_groups": 6
+    },
+    "har_811": {
+      "file_hash": "d27a154e393d64cf44913e5933a1c6cb8775e50d282b3bb96db41acbe0b406fd",
+      "pool_rows": 5108,
+      "witness_rows": 2244,
+      "pool_groups": 15,
+      "witness_groups": 6
+    },
+    "har_1093": {
+      "file_hash": "3f3e085a980c1f7b742a2050655e8c5384531f8ba5f0ab292a92570468c4ea92",
+      "pool_rows": 5330,
+      "witness_rows": 2022,
+      "pool_groups": 15,
+      "witness_groups": 6
+    },
+    "har_1729": {
+      "file_hash": "88ccfdd4dccf01afd4c1aed1472a6f0891e6d11449608e13b5f92c28f14cc3f5",
+      "pool_rows": 5222,
+      "witness_rows": 2130,
+      "pool_groups": 15,
+      "witness_groups": 6
+    },
+    "har_2617": {
+      "file_hash": "94a3f1aaafa221e4f816cf21e357d385b4ea408f1a3211913826d8642a073c67",
+      "pool_rows": 5224,
+      "witness_rows": 2128,
+      "pool_groups": 15,
+      "witness_groups": 6
+    },
+    "htru2_372": {
+      "file_hash": "74ae54d24816cb7c4362c6c2c468a5b6e6365d8cf6b24875a0244330729d5a9d",
+      "pool_rows": 9396,
+      "witness_rows": 3132,
+      "pool_groups": 9396,
+      "witness_groups": 3132
+    },
+    "htru2_811": {
+      "file_hash": "44ffe20f33ab72a3b034146caed57a17e0e94e8dfdc2466bf4fdd224f1aba3a9",
+      "pool_rows": 9396,
+      "witness_rows": 3132,
+      "pool_groups": 9396,
+      "witness_groups": 3132
+    },
+    "htru2_1093": {
+      "file_hash": "692c84d099f09f5b6981cbc79ca3489567b89de2e4e3db08b151170c245ea1d8",
+      "pool_rows": 9396,
+      "witness_rows": 3132,
+      "pool_groups": 9396,
+      "witness_groups": 3132
+    },
+    "htru2_1729": {
+      "file_hash": "3121205d77b8d5aa5f4207e34a9aa605605f74c7f14812a01b0431561b85e162",
+      "pool_rows": 9396,
+      "witness_rows": 3132,
+      "pool_groups": 9396,
+      "witness_groups": 3132
+    },
+    "htru2_2617": {
+      "file_hash": "3bfdd7ab3e3448a8c9c950f836ef94ca532b313fc5041d47345726ece58a99e9",
+      "pool_rows": 9396,
+      "witness_rows": 3132,
+      "pool_groups": 9396,
+      "witness_groups": 3132
+    }
+  },
+  "locked_at": "2026-12-21T11:59:49+08:00"
+}

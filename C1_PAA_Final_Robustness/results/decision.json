@@ -1,0 +1,11 @@
+{
+  "grade": "B",
+  "primary_practical_closeness_supported": [
+    "optdigits",
+    "spambase"
+  ],
+  "both_confirmation_meet_A_precision_and_cost": false,
+  "both_confirmation_meet_C_precision_and_cost": false,
+  "early_panel_has_clear_margin_advantage": false,
+  "early_panel_has_clear_count_advantage": false
+}

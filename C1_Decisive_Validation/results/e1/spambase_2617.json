@@ -1,0 +1,270 @@
+{
+  "data": "spambase",
+  "seed": 2617,
+  "pool": 2381,
+  "witness": 872,
+  "outer_test": 1348,
+  "capacity": 238,
+  "budget": 375,
+  "preprocess_s": 0.006008600001223385,
+  "order": [
+    [
+      "random",
+      "cluster_size",
+      "error_rate",
+      "c1",
+      "witness_count"
+    ],
+    [
+      "error_rate",
+      "c1",
+      "random",
+      "cluster_size",
+      "witness_count"
+    ],
+    [
+      "c1",
+      "witness_count",
+      "error_rate",
+      "random",
+      "cluster_size"
+    ]
+  ],
+  "methods": {
+    "random": {
+      "macro_f1": 0.8580751366239416,
+      "accuracy": 0.865727002967359,
+      "recall": {
+        "0": 0.896969696969697,
+        "1": 0.8164435946462715
+      },
+      "selected": 238,
+      "retained_fraction": 0.0999580008399832,
+      "alternatives": 375,
+      "swaps": 13,
+      "cluster_visits": 104,
+      "psc_proposals": null,
+      "psc_filled": null,
+      "psc_clusters": null,
+      "psc_border_checks": null,
+      "prediction_s": 0.002252200007205829,
+      "repeats": [
+        {
+          "select_s": 0.15906840001116507,
+          "initialize_s": 0.13141629999154247,
+          "order_s": 7.730000652372837e-05,
+          "rss_start_mib": 170.7734375,
+          "rss_observed_peak_mib": 172.0234375,
+          "rss_observed_growth_mib": 1.25,
+          "rss_poll_samples": 10
+        },
+        {
+          "select_s": 0.14461600000504404,
+          "initialize_s": 0.12087790001532994,
+          "order_s": 0.0001047999830916524,
+          "rss_start_mib": 170.7734375,
+          "rss_observed_peak_mib": 172.0234375,
+          "rss_observed_growth_mib": 1.25,
+          "rss_poll_samples": 9
+        },
+        {
+          "select_s": 0.15527640000800602,
+          "initialize_s": 0.12263710002298467,
+          "order_s": 7.419998291879892e-05,
+          "rss_start_mib": 170.7734375,
+          "rss_observed_peak_mib": 172.30859375,
+          "rss_observed_growth_mib": 1.53515625,
+          "rss_poll_samples": 10
+        }
+      ]
+    },
+    "cluster_size": {
+      "macro_f1": 0.8461921457170716,
+      "accuracy": 0.8531157270029673,
+      "recall": {
+        "0": 0.8703030303030304,
+        "1": 0.8260038240917782
+      },
+      "selected": 238,
+      "retained_fraction": 0.0999580008399832,
+      "alternatives": 375,
+      "swaps": 28,
+      "cluster_visits": 54,
+      "psc_proposals": null,
+      "psc_filled": null,
+      "psc_clusters": null,
+      "psc_border_checks": null,
+      "prediction_s": 0.0026562999992165715,
+      "repeats": [
+        {
+          "select_s": 0.14150620001601055,
+          "initialize_s": 0.12189909999142401,
+          "order_s": 2.710000262595713e-05,
+          "rss_start_mib": 170.7734375,
+          "rss_observed_peak_mib": 172.0234375,
+          "rss_observed_growth_mib": 1.25,
+          "rss_poll_samples": 9
+        },
+        {
+          "select_s": 0.15076160000171512,
+          "initialize_s": 0.13385670000570826,
+          "order_s": 1.930000144056976e-05,
+          "rss_start_mib": 170.7734375,
+          "rss_observed_peak_mib": 172.0234375,
+          "rss_observed_growth_mib": 1.25,
+          "rss_poll_samples": 10
+        },
+        {
+          "select_s": 0.14133220000076108,
+          "initialize_s": 0.12164090000442229,
+          "order_s": 2.3500004317611456e-05,
+          "rss_start_mib": 170.7734375,
+          "rss_observed_peak_mib": 172.0234375,
+          "rss_observed_growth_mib": 1.25,
+          "rss_poll_samples": 9
+        }
+      ]
+    },
+    "error_rate": {
+      "macro_f1": 0.867407278828907,
+      "accuracy": 0.8738872403560831,
+      "recall": {
+        "0": 0.8945454545454545,
+        "1": 0.8413001912045889
+      },
+      "selected": 238,
+      "retained_fraction": 0.0999580008399832,
+      "alternatives": 375,
+      "swaps": 26,
+      "cluster_visits": 80,
+      "psc_proposals": null,
+      "psc_filled": null,
+      "psc_clusters": null,
+      "psc_border_checks": null,
+      "prediction_s": 0.001787999994121492,
+      "repeats": [
+        {
+          "select_s": 0.14903959998628125,
+          "initialize_s": 0.12718919999315403,
+          "order_s": 0.00021379999816417694,
+          "rss_start_mib": 170.7734375,
+          "rss_observed_peak_mib": 172.0234375,
+          "rss_observed_growth_mib": 1.25,
+          "rss_poll_samples": 9
+        },
+        {
+          "select_s": 0.12817710000672378,
+          "initialize_s": 0.10953129999688827,
+          "order_s": 0.00024300001678057015,
+          "rss_start_mib": 170.7734375,
+          "rss_observed_peak_mib": 172.0234375,
+          "rss_observed_growth_mib": 1.25,
+          "rss_poll_samples": 9
+        },
+        {
+          "select_s": 0.14766600000439212,
+          "initialize_s": 0.1268839999975171,
+          "order_s": 0.00017839999054558575,
+          "rss_start_mib": 170.7734375,
+          "rss_observed_peak_mib": 172.80859375,
+          "rss_observed_growth_mib": 2.03515625,
+          "rss_poll_samples": 10
+        }
+      ]
+    },
+    "c1": {
+      "macro_f1": 0.8594124804449852,
+      "accuracy": 0.8664688427299704,
+      "recall": {
+        "0": 0.8909090909090909,
+        "1": 0.8279158699808795
+      },
+      "selected": 238,
+      "retained_fraction": 0.0999580008399832,
+      "alternatives": 375,
+      "swaps": 29,
+      "cluster_visits": 80,
+      "psc_proposals": null,
+      "psc_filled": null,
+      "psc_clusters": null,
+      "psc_border_checks": null,
+      "prediction_s": 0.003196600009687245,
+      "repeats": [
+        {
+          "select_s": 0.16372599999886006,
+          "initialize_s": 0.14191140001639724,
+          "order_s": 0.00015459998394362628,
+          "rss_start_mib": 170.7734375,
+          "rss_observed_peak_mib": 172.0234375,
+          "rss_observed_growth_mib": 1.25,
+          "rss_poll_samples": 10
+        },
+        {
+          "select_s": 0.15350319998105988,
+          "initialize_s": 0.12948299999698065,
+          "order_s": 0.0002497000095900148,
+          "rss_start_mib": 170.7734375,
+          "rss_observed_peak_mib": 172.0234375,
+          "rss_observed_growth_mib": 1.25,
+          "rss_poll_samples": 10
+        },
+        {
+          "select_s": 0.14887760000419803,
+          "initialize_s": 0.12649160000728443,
+          "order_s": 0.00013880000915378332,
+          "rss_start_mib": 170.7734375,
+          "rss_observed_peak_mib": 172.0234375,
+          "rss_observed_growth_mib": 1.25,
+          "rss_poll_samples": 10
+        }
+      ]
+    },
+    "witness_count": {
+      "macro_f1": 0.8615444626786781,
+      "accuracy": 0.8679525222551929,
+      "recall": {
+        "0": 0.8848484848484849,
+        "1": 0.8413001912045889
+      },
+      "selected": 238,
+      "retained_fraction": 0.0999580008399832,
+      "alternatives": 375,
+      "swaps": 29,
+      "cluster_visits": 56,
+      "psc_proposals": null,
+      "psc_filled": null,
+      "psc_clusters": null,
+      "psc_border_checks": null,
+      "prediction_s": 0.001941499998793006,
+      "repeats": [
+        {
+          "select_s": 0.15213790000416338,
+          "initialize_s": 0.122173899988411,
+          "order_s": 0.0002445999998599291,
+          "rss_start_mib": 170.7734375,
+          "rss_observed_peak_mib": 172.0234375,
+          "rss_observed_growth_mib": 1.25,
+          "rss_poll_samples": 9
+        },
+        {
+          "select_s": 0.16001339998911135,
+          "initialize_s": 0.13690600002883002,
+          "order_s": 8.349999552592635e-05,
+          "rss_start_mib": 170.7734375,
+          "rss_observed_peak_mib": 172.0234375,
+          "rss_observed_growth_mib": 1.25,
+          "rss_poll_samples": 10
+        },
+        {
+          "select_s": 0.13329719999455847,
+          "initialize_s": 0.11526630001026206,
+          "order_s": 9.71999834291637e-05,
+          "rss_start_mib": 170.7734375,
+          "rss_observed_peak_mib": 172.109375,
+          "rss_observed_growth_mib": 1.3359375,
+          "rss_poll_samples": 9
+        }
+      ]
+    }
+  }
+}

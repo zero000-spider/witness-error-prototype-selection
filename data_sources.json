@@ -1,0 +1,62 @@
+[
+  {
+    "name": "letter",
+    "path": "data/letter.zip",
+    "url": "https://archive.ics.uci.edu/static/public/59/letter+recognition.zip",
+    "sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f"
+  },
+  {
+    "name": "satimage",
+    "path": "data/satimage.zip",
+    "url": "https://archive.ics.uci.edu/static/public/146/statlog+landsat+satellite.zip",
+    "sha256": "7c54e0e11c872a1b0b647da370d596dcb06746159cce4121d92ccd70b7d7ce3c"
+  },
+  {
+    "name": "optdigits",
+    "path": "data/optdigits.zip",
+    "url": "https://archive.ics.uci.edu/static/public/80/optical+recognition+of+handwritten+digits.zip",
+    "sha256": "0d7b054fea010270e9b3f06411c654c5e59547732ad626381980baffe0a23fb0"
+  },
+  {
+    "name": "pendigits",
+    "path": "data/pendigits.zip",
+    "url": "https://archive.ics.uci.edu/static/public/81/pen+based+recognition+of+handwritten+digits.zip",
+    "sha256": "1e02bea023613c2b11c9492f6f34caf975420455934f3527d270cee9a1f03b64"
+  },
+  {
+    "name": "avila",
+    "path": "data/avila.zip",
+    "url": "https://archive.ics.uci.edu/static/public/459/avila.zip",
+    "sha256": "6a7e552eb45f8766a4207a6407fcff98d25ac5482759f2ca84a871dd9f5ca202"
+  },
+  {
+    "name": "segment",
+    "path": "data/segment.zip",
+    "url": "https://archive.ics.uci.edu/static/public/50/image+segmentation.zip",
+    "sha256": "db4297f9a7d6acfe63495452118bdeff9c0d0eab14c75bd0ee7678f79f488914"
+  },
+  {
+    "name": "spambase",
+    "path": "data/spambase.zip",
+    "url": "https://archive.ics.uci.edu/static/public/94/spambase.zip",
+    "sha256": "813ac1df8effac70463c09c9c4b11e8803eefcab54771af66150852bcdcd1636"
+  },
+  {
+    "name": "drybean",
+    "path": "data/drybean.zip",
+    "url": "https://archive.ics.uci.edu/static/public/602/dry+bean+dataset.zip",
+    "sha256": "0a64eff5be87f48c3dbbfc0a12a56c5d5b5167ef8e61cd45d69b3e7c7130c06f"
+  },
+  {
+    "name": "har",
+    "path": "C1_Decisive_Validation/data/har.zip",
+    "url": "https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip",
+    "sha256": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031"
+  },
+  {
+    "name": "htru2",
+    "path": "C1_Decisive_Validation/data/htru2.zip",
+    "url": "https://archive.ics.uci.edu/static/public/372/htru2.zip",
+    "sha256": "ba442c076dd22a8952700f26e38499fc1806037dcf7bea0e125e6bfba393f379"
+  }
+]

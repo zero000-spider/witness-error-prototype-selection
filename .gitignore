@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.npz
+*.download
+*.log
+*.tmp
+*.png
+*.eps
+*.zip
+.env
+.env.*
+/runs/
