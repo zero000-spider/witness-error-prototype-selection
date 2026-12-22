@@ -239,10 +239,11 @@
   "figures/Fig2_source.csv": "aabae56cdf2ebd56b085304837367193cb585bb5ecf294e140994b4ff2c98564",
   "figures/Fig3_source.csv": "d144c401f47d81308e80c216e448448de61cffd0fe99370bf0e3138ff4b7101a",
   "figures/plot_figures.py": "12a854186ab4f3ac73ba9f8e59f66146c05776cf7b6e71281e73c6892c09571a",
-  "README.md": "9f8e4e8c3b542ef97988d1c9fb7dd20ab8f3853b15e663a7a0c162e34a19a55f",
+  "README.md": "53a36b604848e7062bbbb536f142f2965bccb6304e69a63b306a8b49052b0d95",
   "reproduce.py": "77486ea9c367f9df45e01f09087e4f3e5daf61e0d9f59f4eeecc48073432fb4c",
   "requirements.txt": "8c61ca1b0b133c7a5c9d87c3a9b3da571cf3bf9b41f56b7e93dd62e51042628e",
   "restore_arrays.py": "0790f60643d21865109a88e5eae79faf745f1bc0ae6cadf9c42884447f52d1e0",
   "src/prototypes.py": "abacb4d67c24657ae0043fcaffff9f7bcee1802f35b5aaae1b0d73ef4d961b86",
-  "THIRD_PARTY.md": "28aad671ccd44c986bd89b8250bc1efe08a9403ced3fb9c93d709a94e63852ad"
+  "THIRD_PARTY.md": "28aad671ccd44c986bd89b8250bc1efe08a9403ced3fb9c93d709a94e63852ad",
+  "figures/plot_manuscript_figures.py": "c8a620bbb5f9469d3048da7e42af86cc82ee49798692f8c4ef475eea7052c4fb"
 }

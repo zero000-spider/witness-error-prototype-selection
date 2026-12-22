@@ -2,6 +2,16 @@
 
 This repository contains the reference implementation, frozen split indices, study results, statistical scripts and figure sources for the manuscript prepared for *Pattern Analysis and Applications*.
 
+## Manuscript artwork
+
+Regenerate the three monochrome figures used in the manuscript from the released summaries. The script writes EPS, PDF and SVG vector files and 1200 dpi PNGs. Figure 1 is an illustrative workflow. Figures 2 and 3 use the released experiment summaries and can be regenerated without running any experiment.
+
+```powershell
+./.venv/Scripts/python.exe figures/plot_manuscript_figures.py --out ./runs/manuscript-figures
+```
+
+Use the setup commands below to install the pinned dependencies. The artwork uses Arial when available and falls back to DejaVu Sans.
+
 ## Robustness Revision
 
 The manuscript’s Section 5.5 and Table 5 use the fixed-512 comparison in `C1_PAA_Final_Robustness/results/paired.csv`. Appendix D uses `C1_PAA_Final_Validation/results/mechanism_per_seed.csv`, `C1_PAA_Final_Robustness/results/by_dataset.csv` and `similarity_by_dataset.csv`. Appendix E uses `archive_reverification.json`, `archive_uncertainty.csv` and `har_leave_one_block.csv` in the robustness results directory. The blocks in the latter file are in ascending order of the original public HAR volunteer codes. All paths in this paragraph other than the file names in the last two lists are relative to the repository root. See [the fixed-512 protocol](C1_PAA_Final_Robustness/PROTOCOL.md).
