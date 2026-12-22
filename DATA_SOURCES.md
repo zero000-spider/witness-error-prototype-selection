@@ -1,6 +1,6 @@
 # Dataset attribution and use
 
-The official UCI dataset records below identify the deposits as [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The original datasets are downloaded by the scripts and are excluded from the release tree. The study used derived partitions and candidate-pool standardization. Released split arrays provide row positions in the cited source files. Wine is loaded from the pinned scikit-learn version.
+The UCI records below list the deposits under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The scripts fetch the original data from their sources and use the released split arrays to identify source rows. The preprocessing fits a scaler on each candidate pool. The Wine benchmark uses the copy in the pinned scikit-learn version.
 
 | Dataset | Source credit and record |
 | --- | --- |
