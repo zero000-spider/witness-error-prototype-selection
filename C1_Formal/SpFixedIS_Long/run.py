@@ -25,7 +25,7 @@ sys.path.insert(0, str(FORMAL))
 from runner import DATASETS, MEMORY, PROCESS, SEEDS, MemoryTrace, ProcessMemory, prepared
 from SpFixedIS import SpFixedIS
 
-FORMAL_RESULTS = FORMAL / "results"
+FORMAL_RESULTS = Path(os.environ.get("C1_FORMAL_RESULTS", FORMAL / "results")).resolve()
 AUTHOR_COMMIT = "66efff5a75b522987057d1f1e9b03a249322bd70"
 
 

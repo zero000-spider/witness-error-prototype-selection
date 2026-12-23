@@ -75,3 +75,25 @@ For the joint bootstrap in Appendix E, first run `reproduce.py orders` as shown 
 | Section 5.5 and Table 5 | [Paired contrasts at 512 evaluations](C1_PAA_Final_Robustness/results/paired.csv). |
 | Appendix D | [Matched-budget mechanism summaries](C1_PAA_Final_Validation/results/mechanism_per_seed.csv), [results by dataset](C1_PAA_Final_Robustness/results/by_dataset.csv), and [ordering and subset overlaps](C1_PAA_Final_Robustness/results/similarity_by_dataset.csv). |
 | Appendix E | [Sensitivity checks](C1_PAA_Final_Robustness/results/archive_reverification.json), [bootstrap intervals](C1_PAA_Final_Robustness/results/archive_uncertainty.csv), and [HAR leave-one-volunteer results](C1_PAA_Final_Robustness/results/har_leave_one_block.csv). HAR blocks follow the ascending volunteer codes in the public data. |
+
+## Appendix F. Fixed budgets, priority ties and initialization
+
+Use the pinned environment and run commands from the extracted project root.
+Run `python summarize_extension.py` to reproduce Table 18 and paired differences from the supplied 45 CSVs without downloading datasets. The script checks the 200 overlapping cells against the original four-task scores, accepted moves, visits and final witness losses. Each difference is Error Count minus the comparator in macro F1 percentage points. The low and high columns are percentile limits over all 3,125 ordered resamples of five paired seeds with fixed tests. They do not account for test sampling.
+
+For a full rerun, use a fresh working copy because the scripts replace derived CSVs and timing records. Fetch the data as described above and rename the supplied extension directory to extension_archive. Run the following commands in order.
+
+    python extension.py
+    python summarize_extension.py
+    python restart.py
+
+The first command restores split arrays, checks the historical subsets and writes one CSV per dataset and seed. It resumes by skipping existing files. The B and options columns give the historical cap and the available candidate count. Tie 0 uses index order. Ties 1–3 use shared random permutations within each seed. Random Order is reused across tie conditions. The paired file reports each contrast and the summary averages tie permutations within seeds. The margin rules run only at 512. The restart file repeats each selection time and macro F1 across class rows. Average by dataset, seed and method before pooling. Timings are descriptive.
+
+For the separate default SpFixedIS comparison, set the C1_FORMAL_RESULTS environment variable to a same-machine historical results directory containing all_cells.csv and splits before running the long comparison. The default is the archived C1_Formal/results directory. Appendix F does not update the archived timing study.
+
+
+| Analysis | Inputs | Script | Outputs |
+| --- | --- | --- | --- |
+| Table 18 and tie sensitivity | Nine source archives, archived splits and rankings | extension.py | extension/*.csv (45 files, 1,890 rows) |
+| Paired effects and seed intervals | extension/*.csv and C1_PAA_Final_Validation/results/fixed_per_seed.csv | summarize_extension.py | paired_extension.csv and summary_extension.csv |
+| Five initializations | HAR and HTRU2 data, splits and fixed-budget scores | restart.py | restart.csv with selection times and class recalls |
