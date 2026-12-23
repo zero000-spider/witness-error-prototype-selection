@@ -97,3 +97,7 @@ For the separate default SpFixedIS comparison, set the C1_FORMAL_RESULTS environ
 | Table 18 and tie sensitivity | Nine source archives, archived splits and rankings | extension.py | extension/*.csv (45 files, 1,890 rows) |
 | Paired effects and seed intervals | extension/*.csv and C1_PAA_Final_Validation/results/fixed_per_seed.csv | summarize_extension.py | paired_extension.csv and summary_extension.csv |
 | Five initializations | HAR and HTRU2 data, splits and fixed-budget scores | restart.py | restart.csv with selection times and class recalls |
+
+## Appendix G. External selectors at matched capacity
+
+The [external comparison](external_baselines/README.md) covers HAR and HTRU2. It reports the graph-based, genetic and author-default SpFixedIS results alongside Error Count at 512 evaluations. The README gives the commands for rebuilding Table 19 from the per-seed results and rerunning the selectors.

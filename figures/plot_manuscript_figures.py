@@ -31,7 +31,7 @@ def export(fig, output, name):
 
 
 def workflow(output):
-    fig, (flow, example) = plt.subplots(2, 1, figsize=(7.35, 3.28),
+    fig, (flow, example) = plt.subplots(2, 1, figsize=(6.5, 3.50),
                                         gridspec_kw={"height_ratios": [1.36, 1]})
     fig.subplots_adjust(left=.01, right=.99, bottom=.04, top=.99, hspace=.14)
     for ax in (flow, example):
@@ -50,13 +50,15 @@ def workflow(output):
                                   "shrinkA": 0, "shrinkB": 0})
 
     flow.text(.015, .96, "(a) Selection and outer-test evaluation", va="top", fontweight="bold")
-    flow.text(.016, .79, "Outer training data", fontweight="bold")
     box(.015, .47, .205, .24, "Candidate pool\nInitial prototypes")
-    box(.30, .47, .309, .24, "Rank slots by initial witness errors", emphasis=True)
-    box(.72, .47, .265, .24, "Evaluate within-cluster moves\nunder budget B")
+    box(.30, .47, .309, .24, "Rank slots by initial\nwitness errors", emphasis=True)
+    box(.72, .47, .265, .24, "Evaluate within-cluster\nmoves under budget B")
     box(.015, .135, .205, .23, "Labeled witness set")
     box(.72, .135, .265, .23, "Evaluate the final subset\nwith 1-NN")
     box(.30, .016, .245, .19, "Held-out outer test")
+    flow.plot([.19, .19, .853], [.71, .82, .82], color=INK, lw=.85)
+    arrow((.853, .82), (.853, .71))
+    flow.text(.56, .84, "Candidate lists", ha="center", va="bottom", fontsize=8.5)
     arrow((.22, .59), (.30, .59))
     arrow((.609, .59), (.72, .59))
     arrow((.22, .30), (.34, .47))
@@ -93,8 +95,8 @@ def paired_effects(output):
     panels = [("equal_dataset_mean", "(a) Seven exploratory datasets"), ("har", "(b) HAR"), ("htru2", "(c) HTRU2")]
     methods = [("random", "Random Order"), ("witness_count", "Witness Count"),
                ("cluster_size", "Cluster Size"), ("error_rate", "Witness Error Rate")]
-    fig, axs = plt.subplots(3, 1, sharex=True, figsize=(7.35, 4.75))
-    fig.subplots_adjust(left=.27, right=.977, bottom=.18, top=.945, hspace=.48)
+    fig, axs = plt.subplots(3, 1, sharex=True, figsize=(5.8, 4.75))
+    fig.subplots_adjust(left=.29, right=.977, bottom=.18, top=.945, hspace=.48)
     for ax, (dataset, title) in zip(axs, panels, strict=True):
         ax.set_title(title, loc="left", fontsize=10, pad=6)
         for cutoff in (-.50, .50):
@@ -117,7 +119,7 @@ def paired_effects(output):
         ax.set_xlim(-1.04, 2.38)
         ax.tick_params(axis="y", length=0, pad=6, labelsize=8.5)
         ax.spines["left"].set_visible(False)
-    axs[-1].set_xlabel("Macro F1 difference (error count minus comparator, percentage points)")
+    axs[-1].set_xlabel("Macro F1 difference (Error Count minus comparator), pp")
     handles = [
         Line2D([0], [0], marker="o", color=INK, label="Primary paired bootstrap", ms=4),
         Line2D([0], [0], marker="o", mfc="white", color=INK, linestyle="--",
@@ -143,18 +145,18 @@ def tradeoff(output):
     }
     zoom_labels = {
         "har": {"c1": (.62, .88), "error_rate": (.10, .81), "random": (.52, .13),
-                "witness_count": (.67, .47), "cluster_size": (.04, .29)},
-        "htru2": {"c1": (.08, .87), "error_rate": (.69, .88), "random": (.76, .12),
+                "witness_count": (.58, .47), "cluster_size": (.04, .29)},
+        "htru2": {"c1": (.08, .87), "error_rate": (.62, .88), "random": (.72, .12),
                   "witness_count": (.36, .40), "cluster_size": (.045, .45)},
     }
-    fig, axs = plt.subplots(2, 2, figsize=(7.35, 5.1))
+    fig, axs = plt.subplots(2, 2, figsize=(6.5, 5.1))
     fig.subplots_adjust(left=.115, right=.978, bottom=.21, top=.93, hspace=.55, wspace=.37)
     for col, (dataset, scale_x, scale_y, ticks, zoom_x, zoom_y) in enumerate([
         ("har", (.32, 2.5), (.74, .84), [.4, .7, 1, 2], (1.855, 1.975), (.808, .824)),
         ("htru2", (.018, 1.8), (.47, .935), [.02, .1, .3, 1], (1.263, 1.312), (.8955, .9043)),
     ]):
         whole, zoom = axs[:, col]
-        whole.set_title(f"({'ab'[col]}) {dataset.upper()}: all selectors", loc="left", fontsize=9.7)
+        whole.set_title(f"({'ab'[col]}) {dataset.upper()}: nine selectors", loc="left", fontsize=9.7)
         zoom.set_title(f"({'cd'[col]}) {dataset.upper()}: ordering methods", loc="left", fontsize=9.7)
         whole.set_xscale("log")
         whole.set(xlim=scale_x, ylim=scale_y)
@@ -166,7 +168,7 @@ def tradeoff(output):
         zoom.yaxis.set_major_formatter(FuncFormatter(lambda val, _: f"{val:.3f}"))
         x0, x1 = zoom_x
         y0, y1 = zoom_y
-        whole.add_patch(Rectangle((x0, y0), x1-x0, y1-y0, ec=GRAY, fc="none", linestyle="--", lw=.8))
+        whole.add_patch(Rectangle((x0, y0), x1-x0, y1-y0, ec=GRAY, fc="#E6E6E6", linestyle="--", lw=1.25, zorder=1))
         for method, (marker, fill, label) in symbols.items():
             row = data.loc[dataset, method]
             xy = (row.median_select_s, row.macro_f1)
@@ -175,7 +177,7 @@ def tradeoff(output):
                            facecolors=INK if fill else "white", linewidths=.85, zorder=3)
             if method in zoom_labels[dataset]:
                 zoom.annotate(label, xy=xy, xytext=zoom_labels[dataset][method],
-                              textcoords="axes fraction", color=INK, fontsize=7.7,
+                              textcoords="axes fraction", color=INK, fontsize=8.2,
                               bbox={"facecolor": "white", "edgecolor": "none", "pad": .25},
                               arrowprops={"arrowstyle": "-", "color": INK, "lw": .55, "shrinkB": 4},
                               ha="left", va="center", zorder=4)
